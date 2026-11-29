@@ -29,12 +29,25 @@ class contract{
     virtual ~contract(){
 
     }
-
+};
+class flatContract: public contract{
+    private:
+        double rate;
     
+    public:
+        flatContract(string authorName, string bookTitle, int soldCopies, double bookPrice, double rate): contract(authorName, bookTitle, soldCopies, bookPrice){
+            this -> rate = rate;
+        }
+        double Royalty() override
+        {
+            return soldCopies * bookPrice * rate / 100;
+        }
+        
 };
 
 
 int main() {
+    
 
     return 0;
 }
