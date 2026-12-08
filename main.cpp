@@ -19,7 +19,7 @@ class contract{
         
         virtual double Royalty() = 0;
 
-        virtual display(){
+        virtual void display(){
             cout<<"Author:"<<authorName<<endl;
             cout<<"Title:"<<bookTitle<<endl;
             cout<<"Sold:"<<soldCopies<<endl;
@@ -35,7 +35,7 @@ class flatContract: public contract{
         double rate;
     
     public:
-        flatContract(string authorName, string bookTitle, int soldCopies, double bookPrice, double rate): contract(authorName, bookTitle, soldCopies, bookPrice){
+        flatContract(string authorName, string bookTitle, int soldCopies, double bookPrice, double rate) : contract(authorName, bookTitle, soldCopies, bookPrice){
             this -> rate = rate;
         }
         double Royalty() override
@@ -47,7 +47,20 @@ class flatContract: public contract{
 
 
 int main() {
-    
+    cout<<"Enter author name: "<<endl;
+    string authorName;
+    cout<<"Enter book title: "<<endl;
+    string bookTitle;
+    cout<<"Enter sold copies: "<<endl;
+    int soldCopies;
+    cout<<"Enter book price: "<<endl;
+    double bookPrice;
+    cout<<"Enter royalty rate: "<<endl;
+    double rate;
+    cin>>authorName>>bookTitle>>soldCopies>>bookPrice>>rate;
+    flatContract contract(authorName, bookTitle, soldCopies, bookPrice, rate);
+    contract.display();
+    cout<<"Royalty: "<<contract.Royalty()<<endl;
 
     return 0;
 }
