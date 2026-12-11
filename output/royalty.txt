@@ -1,0 +1,18 @@
+===== BOOK ROYALTY STATEMENTS =====
+
+Book 1
+--------------------
+Author:abc
+Title:xvc
+Sold:2
+Price:100
+
+Book 2
+--------------------
+Author:zfs
+Title:sf
+Sold:52
+Price:5222
+
+Total Books: 2
+Total Royalty Paid: Rs. 13587.2
